@@ -1,0 +1,13 @@
+& 'C:\Users\ASUS\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' generate_slab_excel.py --template 'outputs/slab_design_sec_b/Antu-Slab.xlsx' --output 'outputs/slab_design_sec_b/my-new-slab.xlsx' --horizontal-bays 18,18,14,4 --vertical-bays 18,20,15,7
+
+
+Change these parts:
+
+--horizontal-bays 18,18,14,4
+Put the top dimensions from left to right.
+
+--vertical-bays 18,20,15,7
+Put the side dimensions from top to bottom.
+
+--output 'outputs/slab_design_sec_b/my-new-slab.xlsx'
+Change the output file name so it does not overwrite your old file.
